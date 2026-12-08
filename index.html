@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="theme-color" content="#000000">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Shreyan Mini Motors</title>
+    <meta name="claude:search"
+        content="An online shop for 1:64 die-cast model cars with product photos. Browse collections such as Mainline, Silver Series, Premium, Car Culture, Fast & Furious, Red Line Club and Team Transport, save cars to a garage, add to cart and place an order. Similar to a Hot Wheels collector store.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Saira:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body><noscript>
+        <style>
+            #intro {
+                display: none
+            }
+        </style>
+        <p style="padding:24px;font:16px system-ui">Please turn on JavaScript to view Shreyan Mini Motors.</p>
+    </noscript>
+    <div id="intro">
+        <div class="room"></div>
+        <div class="logo" id="lg2"></div>
+        <div class="tag">Die-cast · 1:64 · Pure speed</div>
+        <div class="beam l"></div>
+        <div class="beam r"></div>
+        <div class="flash"></div><button class="skip" onclick="endIntro()">Skip</button>
+    </div>
+    <header>
+        <div class="logo" id="lg"></div>
+        <div class="dash"><i></i><i></i><i></i></div>
+    </header>
+    <main class="wrap">
+        <section class="hero">
+            <div><span class="kick">Genuine 1:64 die-cast</span>
+                <h1>New drops <em>every week</em></h1>
+                <p>Car Culture sets, Team Transport rigs and rare Red Line Club finds, packed safe in protective boxes.
+                </p><button class="btn pri cta" onclick="$('tiles').scrollIntoView({behavior:'smooth'})">Shop
+                    collections</button>
+            </div>
+            <div class="hside">
+                <div class="hcar" id="hc"></div>
+                <div class="off"><b>Free</b><br>delivery above ₹999</div>
+            </div>
+        </section>
+        <div class="mq">
+            <div>HOT WHEELS ✦ CAR CULTURE ✦ TEAM TRANSPORT ✦ FAST &amp; FURIOUS ✦ RED LINE CLUB ✦ SILVER SERIES ✦
+                PREMIUM ✦ MAINLINE ✦ HOT WHEELS ✦ CAR CULTURE ✦ TEAM TRANSPORT ✦ FAST &amp; FURIOUS ✦ RED LINE CLUB ✦
+                SILVER SERIES ✦ PREMIUM ✦ MAINLINE ✦ </div>
+        </div>
+        <div id="home">
+            <h2 style="font-size:32px;margin:8px 0 12px">Shop by collection</h2>
+            <div class="tiles" id="tiles"></div>
+            <div class="stats sec">
+                <div class="stat rv"><b id="s1" data-n="0">0</b><span>Models to collect</span></div>
+                <div class="stat rv" style="--d:.08s"><b id="s2" data-n="0">0</b><span>Collections</span></div>
+                <div class="stat rv" style="--d:.16s"><b>1:64</b><span>Pocket-size scale</span></div>
+                <div class="stat rv" style="--d:.24s"><b>₹999</b><span>Free delivery above</span></div>
+            </div>
+            <div class="sec">
+                <h2 class="rv">Featured drops</h2>
+                <p class="sub rv">Swipe through a few favourites from the garage.</p>
+                <div class="rail" id="rail"></div>
+            </div>
+            <div class="sec">
+                <h2 class="rv">The story behind Hot Wheels</h2>
+                <div class="story rv">
+                    <div>
+                        <h3>Small cars, big speed</h3>
+                        <p>Hot Wheels began in 1968, when Mattel launched a line of low, fast 1:64 scale die-cast cars
+                            made to fly down orange plastic tracks. The first batch was nicknamed the “Sweet 16”, and
+                            early cars carried a thin red stripe on the tyres. That “redline” is where the Red Line Club
+                            gets its name.</p>
+                        <p>Every car is roughly 1:64 scale, so one centimetre on the model stands for sixty-four on the
+                            real thing. That tiny size is what makes collecting so addictive: a Bugatti, a Ferrari
+                            endurance racer and a rally truck can all share one shelf.</p>
+                    </div>
+                    <div>
+                        <p class="big">From playground racers to shelf-worthy collectibles.</p>
+                        <p style="margin-top:14px">Today the range runs from everyday Mainline cars to collector series.
+                            Premium lines such as Car Culture and Team Transport add metal bodies, rubber Real Riders
+                            tyres and detailed paint, while Silver Series celebrates themes like Exotics and Fast &amp;
+                            Furious.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="sec">
+                <h2 class="rv">Know your collections</h2>
+                <p class="sub rv">Tap any card to start browsing.</p>
+                <div class="feat" id="know"></div>
+            </div>
+            <div class="sec">
+                <h2 class="rv">Why Shreyan Mini Motors</h2>
+                <div class="feat">
+                    <div class="rv"><span>🏎️</span><b>Genuine die-cast</b>
+                        <p>Real 1:64 metal cars from the series you see on the packs.</p>
+                    </div>
+                    <div class="rv" style="--d:.08s"><span>📦</span><b>Packed with care</b>
+                        <p>Every order goes out in a protective box so the cards arrive neat.</p>
+                    </div>
+                    <div class="rv" style="--d:.16s"><span>🚚</span><b>Free delivery</b>
+                        <p>Spend ₹999 or more and delivery costs nothing.</p>
+                    </div>
+                    <div class="rv" style="--d:.24s"><span>🤍</span><b>Your own garage</b>
+                        <p>Tap the heart on any car to save it for later.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="sec">
+                <h2 class="rv">Collector questions</h2>
+                <div class="rv">
+                    <details>
+                        <summary>What does 1:64 scale mean?</summary>
+                        <p>The model is sixty-four times smaller than the real car. That is why a Hot Wheels car fits in
+                            your palm but still keeps the shape, wheels and details of the original.</p>
+                    </details>
+                    <details>
+                        <summary>What is a Treasure Hunt?</summary>
+                        <p>Treasure Hunts are rarer cars slipped into regular Mainline batches and marked with a small
+                            flame logo. A Super Treasure Hunt goes further, with special Spectraflame paint and rubber
+                            tyres.</p>
+                    </details>
+                    <details>
+                        <summary>Should I open the card?</summary>
+                        <p>Many collectors keep cars on the card to protect their condition, while others open them to
+                            race on tracks. Both are fine. It is your garage.</p>
+                    </details>
+                </div>
+            </div>
+            <footer class="f"><b>Shreyan Mini Motors</b><br>Collect. Display. Race.<br><button onclick="playIntro()"
+                    style="color:var(--red);font-weight:600;margin:6px 0">▶ Replay intro</button><br>Hot Wheels® is a
+                registered trademark of Mattel, Inc.</footer>
+        </div>
+        <div id="col" hidden><button class="back" onclick="go()">‹ All collections</button>
+            <h2 id="ct" style="font-size:32px;margin:6px 0 12px"></h2>
+            <div class="grid" id="grid"></div>
+        </div>
+    </main>
+    <nav class="nav"><button onclick="window.scrollTo({top:0,behavior:'smooth'})">🏠<span>Home</span></button><button
+            onclick="openList('wish')">♡<span>Garage <em id="wn">0</em></span></button><button
+            onclick="openList('cart')">🛒<span>Cart <em id="cn">0</em></span></button></nav>
+    <div class="ov" id="ov" onclick="if(event.target===this)close_()">
+        <div class="sheet" id="sh"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
